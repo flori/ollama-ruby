@@ -1,5 +1,33 @@
 # Changes
 
+## 2026-12-05 v1.27.3
+
+### Improvements
+
+- Removed the obsolete `s.test_files` array from `ollama-ruby.gemspec`.
+- Renamed `test_dir` to `spec_dir` in `Rakefile` to align with `gem_hadar`
+  **2.28.1**.
+
+### Build & CI
+
+- Updated the `gem_hadar` development dependency requirement from `>= 2.27.1`
+  to `>= 2.28.1`.
+- Updated `rubygems_version` to **4.1.1** in `ollama-ruby.gemspec`.
+- Changed the CI test command in `.all_images.yml` from `bundle exec rake spec`
+  to `bundle exec rake`.
+- Updated `ruby-version` to **4.0** in `.github/workflows/static.yml`.
+- Updated GitHub Actions versions: `actions/checkout` to **v7**,
+  `actions/configure-pages` to **v6**, `actions/upload-pages-artifact` to
+  **v5**, and `actions/deploy-pages` to **v5**.
+- Updated `rubygems_version` to **4.1.0** in `ollama-ruby.gemspec`.
+- Increased the `gem_hadar` development dependency requirement to **2.27.1**.
+
+### Documentation
+
+- Restructured `CHANGES.md` to use standardized section headers (`Features`,
+  `Fixes`, `Improvements`, `Breaking`, `Documentation`, `Build & CI`) for
+  improved consistency and readability.
+
 ## 2026-11-18 v1.27.2
 
 ### Fixes
