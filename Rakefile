@@ -9,7 +9,7 @@ GemHadar do
   homepage    "https://github.com/flori/#{name}"
   summary     'Interacting with the Ollama API'
   description 'Library that allows interacting with the Ollama API'
-  test_dir    'spec'
+  spec_dir    'spec'
   ignore      '.*.sw[pon]', 'pkg', 'Gemfile.lock', '.AppleDouble', '.bundle',
     '.yardoc', 'doc', 'tags', 'errors.lst', 'cscope.out', 'coverage', 'tmp'
   package_ignore '.all_images.yml', '.tool-versions', '.gitignore', 'VERSION',
